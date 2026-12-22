@@ -1,0 +1,6 @@
+{
+  "name": "AIRFINGER",
+  "description": "On-device Android air mouse using front-camera MediaPipe hand tracking, Dynamic Island floating preview, and Accessibility gesture control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

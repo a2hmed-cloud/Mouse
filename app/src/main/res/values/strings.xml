@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AIRFINGER</string>
+    <string name="accessibility_service_description">AIRFINGER simulates touch taps, double taps, and vertical scroll swipes based on your finger gestures tracked locally via the front camera. No screen content or camera frames ever leave your device.</string>
+    <string name="notification_channel_name">AIRFINGER Tracking Service</string>
+    <string name="notification_channel_desc">Shows status and quick controls while front-camera air mouse tracking is active.</string>
+    <string name="notification_title_active">AIRFINGER Air Mouse Active</string>
+    <string name="notification_title_paused">AIRFINGER Air Mouse Paused</string>
+    <string name="notification_text_active">Tracking index finger locally on-device. Zero frames uploaded.</string>
+    <string name="notification_text_paused">Tap Resume to continue gesture tracking.</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Stop</string>
+</resources>
